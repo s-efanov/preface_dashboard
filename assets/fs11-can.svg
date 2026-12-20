@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="366" viewBox="0 0 1024 366" role="img" aria-labelledby="title desc">
+  <title id="title">Связь головного устройства с приборкой FS11-A3</title>
+  <desc id="desc">T_BOX_CAN соединяет контакты 11 и 8 разъёма IP49 с 5 и 6 разъёма IP01b. Для IF-CAN используются 10 и 7 со стороны ГУ, 7 и 8 со стороны IPK. К IF-CAN подключён шлюз.</desc>
+  <rect width="1024" height="366" rx="18" fill="#101b2d"/>
+  <g font-family="Arial, sans-serif" fill="#f3f7ff" font-size="21">
+    <g fill="#192b42" stroke="#3b526d" stroke-width="1.5">
+      <rect x="30" y="30" width="262" height="250" rx="14"/>
+      <rect x="732" y="30" width="262" height="250" rx="14"/>
+    </g>
+    <g font-size="17" fill="#b7c8df">
+      <text x="54" y="64">Головное устройство</text>
+      <text x="756" y="64">Приборная панель</text>
+    </g>
+    <g font-weight="bold" font-size="28">
+      <text x="54" y="101">IHU623G</text>
+      <text x="756" y="101">ECMC1</text>
+    </g>
+    <g text-anchor="middle" font-size="19" font-weight="bold">
+      <text x="512" y="112" fill="#6be3c9">T_BOX_CAN</text>
+      <text x="512" y="209" fill="#8ac5ff">IF-CAN</text>
+    </g>
+    <g stroke-width="3" fill="none">
+      <path d="M292 134H732 M292 164H732" stroke="#6be3c9"/>
+      <path d="M292 231H732 M292 261H732 M502 231V254 Q491 261 502 268V294 M536 261V294" stroke="#8ac5ff"/>
+    </g>
+    <g fill="#6be3c9">
+      <circle cx="292" cy="134" r="5"/><circle cx="292" cy="164" r="5"/>
+      <circle cx="732" cy="134" r="5"/><circle cx="732" cy="164" r="5"/>
+    </g>
+    <g fill="#8ac5ff">
+      <circle cx="292" cy="231" r="5"/><circle cx="292" cy="261" r="5"/>
+      <circle cx="732" cy="231" r="5"/><circle cx="732" cy="261" r="5"/>
+      <circle cx="502" cy="231" r="5"/><circle cx="536" cy="261" r="5"/>
+    </g>
+    <g font-family="monospace" font-size="18" text-anchor="end">
+      <text x="270" y="140">IP49 · 11   H</text>
+      <text x="270" y="170">IP49 · 8   L</text>
+      <text x="270" y="237">IP49 · 10   H</text>
+      <text x="270" y="267">IP49 · 7   L</text>
+    </g>
+    <g font-family="monospace" font-size="18">
+      <text x="756" y="140">H   5 · IP01b</text>
+      <text x="756" y="170">L   6 · IP01b</text>
+      <text x="756" y="237">H   7 · IP01b</text>
+      <text x="756" y="267">L   8 · IP01b</text>
+    </g>
+    <rect x="362" y="294" width="328" height="48" rx="10" fill="#192b42" stroke="#3b526d"/>
+    <text x="526" y="325" text-anchor="middle" font-size="19">Шлюз и другие блоки</text>
+  </g>
+</svg>
